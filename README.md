@@ -1,3 +1,5 @@
+> **This repository has moved.** It now lives at [HaveMindHive/perception-inversion/su2-mk-curvature-drift](https://github.com/HaveMindHive/perception-inversion/tree/main/su2-mk-curvature-drift), with its full history. This copy is archived and read-only.
+
 # A certified uniform drift for the SU(2) Migdal-Kadanoff recursion: an invariant cone, entry into the Dobrushin region, and the U(1) contrast
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23816440.svg)](https://doi.org/10.5281/zenodo.23816440)
